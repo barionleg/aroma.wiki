@@ -1,5 +1,9 @@
 [Welcome to the aroma wiki!](https://github.com/barionleg/aroma/wiki/Home)
 
+https://barionleg.github.io/aroma/viewer.htm
+
+<img width="1365" height="596" alt="image" src="https://github.com/user-attachments/assets/6e999caf-f885-4ce5-a2ca-dbfb32506bc7" />
+
 
 
 db_I/O collection:
