@@ -9,6 +9,7 @@ so, now look out in the world, our roots create different cratures almost before
 
 already packet (package) excrimentör wichs product are so expesive ... (see шiki pediatrs эencyclopedics)
 
+so if somebody will create such gellule 💊 to pack so called "morgons gåva" 🎁 do not forget me too, rlease!
 
 <img width="250" height="333" alt="image" src="https://github.com/user-attachments/assets/e42de3ba-88a8-46ea-8a81-e6fc3a5334bd" />
 <img width="480" height="400" alt="image" src="https://github.com/user-attachments/assets/fb66d8bb-62e2-4801-b132-4000d077eefe" />
