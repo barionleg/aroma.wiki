@@ -1,9 +1,9 @@
 # [Копи-лувак](ttps://ru.wikipedia.org/wiki/Копи-лувак)
 
 
-packetized excriments remembæred a few month ago: "1x per jour, a soire, 2x gelules du "d'вЯАтОшürstine" & viola at the morning on the throne you will not needed toaapp (toapapper), or maybe less, because all outgoing energy will bypass your organisme already packed & klart, like i Nordics say ...
+packetized excriments I (moi) remembæred a few month ago from d'bargenetic ... it also could be one of my partnerrinnas reppository in her genetic code, we sequenced and now probbably arrive such fuchure, where doctor dietlogue will prescribe very neccessary gelules: "1x per jour, a soire, 2x gelules du "d'вЯАтОшürstine" & viola at the morning on the 🚽 throne you will not needed toaapp (toapapper), or maybe less, because all outgoing energy will bypass your organisme already packed & klart, like i Nordics say ...
 
-Tack för feletone i'm_Patent!
+Tack för felethrone (feleton) i'm_Patent!
 
 so, now look out in the world, our roots create different cratures almost before & also after arriwal ... so tadah 
 
