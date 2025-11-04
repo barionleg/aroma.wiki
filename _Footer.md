@@ -19,3 +19,14 @@ so if somebody will create such gellule 💊 to pack so called "morgons gåva" �
 <img width="330" height="438" alt="image" src="https://github.com/user-attachments/assets/456f27f2-ea00-49ad-b365-05196809eabe" />
 
 https://ru.wikipedia.org/wiki/Копи-лувак
+
+[Какие зверьки какают кофе?](https://www.google.com/search?q=искусственный+кофе+в+зернах&sca_esv=99aa52ae0359ced5&sxsrf=AE3TifOPKlS5aCMh4gMenhyOJHFNdgD--Q%3A1762245806115&ei=rrwJaZLkBoimkdUPnpne8QE&oq=синтезированный+кофе&gs_lp=Egxnd3Mtd2l6LXNlcnAiJ9GB0LjQvdGC0LXQt9C40YDQvtCy0LDQvdC90YvQuSDQutC-0YTQtSoCCAIyBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBRAAGO8FMgUQABjvBTIFEAAY7wUyBRAAGO8FSLZtUOMXWK8lcAJ4AJABAJgBUqABmAKqAQE0uAEByAEA-AEBmAIGoALsAsICCxAAGIAEGLADGKIEwgIJEAAYFhjHAxgemAMAiAYBkAYBkgcBNqAH-RyyBwE0uAfiAsIHBzItMi4zLjHIB0c&sclient=gws-wiz-serp)
+
+Процесс производства зёрен кофе копи-лувак состоит в том, что мусанги (Paradoxurus hermaphroditus, зверёк семейства виверровых) поедают спелые плоды кофейного дерева (кофейные вишни), переваривают окружающую кофейные зёрна мякоть и испражняют зёрнышки кофе, которые затем собираются людьми, моются и сушатся на солнце.
+
+ი
+ㅎ
+ㅈ
+ㅇ
+ㅋф
+ㅌ
