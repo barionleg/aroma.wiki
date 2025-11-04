@@ -36,3 +36,13 @@ https://nglviewer.org/ngl/?script=showcase/ferredoxin
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2de15b03-15cd-428c-a63d-19dd3691e6e2" />
 
+
+```
+ი
+ㅎ
+ㅈ
+ㅇ
+ㅋф
+ㅌ
+
+```
