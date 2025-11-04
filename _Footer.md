@@ -7,7 +7,7 @@ Tack för felethrone (feleton) i'm_Patent!
 
 so, now look out in the world, our roots create different cratures almost before & also after arriwal ... so tadah 
 
-already packet excrimentör wichs product are so expesive ... (see шiki pediatrs эencyclopedics)
+already packet (package) excrimentör wichs product are so expesive ... (see шiki pediatrs эencyclopedics)
 
 
 <img width="250" height="333" alt="image" src="https://github.com/user-attachments/assets/e42de3ba-88a8-46ea-8a81-e6fc3a5334bd" />
