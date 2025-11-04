@@ -24,6 +24,10 @@ https://ru.wikipedia.org/wiki/Копи-лувак
 
 Процесс производства зёрен кофе копи-лувак состоит в том, что мусанги (Paradoxurus hermaphroditus, зверёк семейства виверровых) поедают спелые плоды кофейного дерева (кофейные вишни), переваривают окружающую кофейные зёрна мякоть и испражняют зёрнышки кофе, которые затем собираются людьми, моются и сушатся на солнце.
 
+
+
+<img width="101" height="267" alt="image" src="https://github.com/user-attachments/assets/1f27988c-9807-448b-be37-19d7be34f0d0" />
+
 ჼ.у. 
 
 ი
@@ -32,5 +36,3 @@ https://ru.wikipedia.org/wiki/Копи-лувак
 ㅇ
 фf
 E
-
-<img width="101" height="267" alt="image" src="https://github.com/user-attachments/assets/1f27988c-9807-448b-be37-19d7be34f0d0" />
