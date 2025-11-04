@@ -30,3 +30,5 @@ https://ru.wikipedia.org/wiki/Копи-лувак
 ㅇ
 ㅋф
 ㅌ
+
+<img width="101" height="267" alt="image" src="https://github.com/user-attachments/assets/1f27988c-9807-448b-be37-19d7be34f0d0" />
