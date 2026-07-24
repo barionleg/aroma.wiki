@@ -1,5 +1,10 @@
 [Welcome to the aroma wiki!](https://github.com/barionleg/aroma/wiki/Home)
 
+aroma_barionleg
+
+bit remembærung on Physic Chemie Ski dialect Pycckuü (writen by Translit): in original LOMONOSOVS & MENdELEEVS Physic Chemical  
+
+
 Аромат_(физика) : https://en.wikipedia.org/wiki/Flavour_(particle_physics)
 
 https://ru.wikipedia.org/wiki/Аромат_(физика)
